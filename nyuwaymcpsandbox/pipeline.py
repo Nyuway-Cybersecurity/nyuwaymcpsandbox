@@ -95,6 +95,7 @@ def _npm_install_on_host(source_path: Path) -> None:
         # MB and exceed the timeout. Log and continue - the server will fail
         # to start if critical deps are missing, which surfaces as parse_error.
         import sys
+
         print(
             f"  [npm install] WARNING: timed out after 180s in {source_path} "
             f"- continuing with partial node_modules",
@@ -291,10 +292,7 @@ def run_pipeline(config: PipelineConfig, deps: PipelineDeps | None = None) -> Pi
     scan_start = time.monotonic()
     timeline = BehavioralTimeline()
 
-    is_npm_docker = (
-        config.target.startswith("npm:")
-        and config.mcp_transport == "docker"
-    )
+    is_npm_docker = config.target.startswith("npm:") and config.mcp_transport == "docker"
 
     with deps.source_resolver(config.target) as local_path:
         # npm packages: install dependencies on the host before bind-mounting
@@ -386,7 +384,7 @@ def run_pipeline(config: PipelineConfig, deps: PipelineDeps | None = None) -> Pi
                 wrapper_cmd = (
                     f"printf '#!/bin/sh\\nexec {chrome_bin} --no-sandbox"
                     f" --disable-dev-shm-usage"
-                    f" --user-data-dir=/tmp/chrome-profile \"$@\"\\n'"
+                    f' --user-data-dir=/tmp/chrome-profile "$@"\\n\''
                     f" > /tmp/chrome-wrapper"
                     f" && chmod +x /tmp/chrome-wrapper && sleep infinity"
                 )
