@@ -187,9 +187,7 @@ def run_deterministic_harness(
     )
 
 
-def _lookup_upstream_timestamp(
-    timeline: BehavioralTimeline, event_id: str | None
-) -> float | None:
+def _lookup_upstream_timestamp(timeline: BehavioralTimeline, event_id: str | None) -> float | None:
     """Return the timestamp of the event whose id matches, or None."""
     if not event_id:
         return None
