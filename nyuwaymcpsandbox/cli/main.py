@@ -292,9 +292,7 @@ def setup():
         click.echo(" OK")
     except ImportError as exc:
         click.echo(" FAILED", err=True)
-        click.echo(
-            "Error: docker-py is not installed. Run: pip install docker", err=True
-        )
+        click.echo("Error: docker-py is not installed. Run: pip install docker", err=True)
         raise SystemExit(1) from exc
     except Exception as e:
         click.echo(" FAILED", err=True)
@@ -333,8 +331,7 @@ def setup():
     click.echo()
     click.echo("Quick start:")
     click.echo(
-        "  nyuwaymcpsandbox detonate . --mcp-transport subprocess"
-        ' --mcp-command "python server.py"'
+        '  nyuwaymcpsandbox detonate . --mcp-transport subprocess --mcp-command "python server.py"'
     )
     raise SystemExit(0)
 
