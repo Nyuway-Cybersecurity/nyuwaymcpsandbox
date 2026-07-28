@@ -9,6 +9,14 @@
 
 Detonate any MCP server in a controlled, instrumented environment. Watch what it actually does at runtime — every network call, file access, environment variable read, subprocess spawn, tool invocation, and timing-based stealth signal. Verifiable behavioral evidence, not inferred intent.
 
+## 🎬 Demo
+
+The example below shows `nyuwaymcpsandbox` executing an MCP server inside an isolated sandbox and generating a behavioural security report.
+
+<p align="center">
+  <img src="docs/images/nyuwaymcpsandbox-demo.gif" alt="nyuwaymcpsandbox Demo" width="900">
+</p>
+
 ```
 $ nyuwaymcpsandbox detonate pypi:mcp-server-git --mcp-command "python -m mcp_server_git --repository ."
 
