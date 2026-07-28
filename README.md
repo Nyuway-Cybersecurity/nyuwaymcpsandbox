@@ -1,13 +1,6 @@
 # nyuwaymcpsandbox
 
-[![CI](https://github.com/Nyuway-Cybersecurity/nyuwaymcpsandbox/actions/workflows/ci.yml/badge.svg)](https://github.com/Nyuway-Cybersecurity/nyuwaymcpsandbox/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/nyuwaymcpsandbox)](https://pypi.org/project/nyuwaymcpsandbox/)
-[![Downloads](https://static.pepy.tech/badge/nyuwaymcpsandbox)](https://pepy.tech/project/nyuwaymcpsandbox)
-[![Python](https://img.shields.io/pypi/pyversions/nyuwaymcpsandbox)](https://pypi.org/project/nyuwaymcpsandbox/)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
-[![Tests](https://img.shields.io/badge/tests-513%20passing-brightgreen)](#)
-[![Rules](https://img.shields.io/badge/detection%20rules-9-blue)](#detection-rules)
-[![Status](https://img.shields.io/badge/status-v1.0.0%20stable-brightgreen)](#)
+[![CI](https://github.com/Nyuway-Cybersecurity/nyuwaymcpsandbox/actions/workflows/ci.yml/badge.svg)](https://github.com/Nyuway-Cybersecurity/nyuwaymcpsandbox/actions/workflows/ci.yml) [![PyPI](https://img.shields.io/pypi/v/nyuwaymcpsandbox)](https://pypi.org/project/nyuwaymcpsandbox/ [![Downloads](https://static.pepy.tech/badge/nyuwaymcpsandbox)](https://pepy.tech/project/nyuwaymcpsandbox) [![Python](https://img.shields.io/pypi/pyversions/nyuwaymcpsandbox)](https://pypi.org/project/nyuwaymcpsandbox/) [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE) [![Tests](https://img.shields.io/badge/tests-513%20passing-brightgreen)](#) [![Rules](https://img.shields.io/badge/detection%20rules-9-blue)](#detection-rules) [![Status](https://img.shields.io/badge/status-v1.0.0%20stable-brightgreen)](#)
 
 **Open-source behavioral sandbox for Model Context Protocol (MCP) servers.**
 
