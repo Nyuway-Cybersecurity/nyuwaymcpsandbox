@@ -1,17 +1,19 @@
 # nyuwaymcpsandbox
 
-[![CI](https://github.com/Nyuway-Cybersecurity/nyuwaymcpsandbox/actions/workflows/ci.yml/badge.svg)](https://github.com/Nyuway-Cybersecurity/nyuwaymcpsandbox/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/nyuwaymcpsandbox)](https://pypi.org/project/nyuwaymcpsandbox/)
-[![Downloads](https://static.pepy.tech/badge/nyuwaymcpsandbox)](https://pepy.tech/project/nyuwaymcpsandbox)
-[![Python](https://img.shields.io/pypi/pyversions/nyuwaymcpsandbox)](https://pypi.org/project/nyuwaymcpsandbox/)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
-[![Tests](https://img.shields.io/badge/tests-513%20passing-brightgreen)](#)
-[![Rules](https://img.shields.io/badge/detection%20rules-9-blue)](#detection-rules)
-[![Status](https://img.shields.io/badge/status-v1.0.0%20stable-brightgreen)](#)
+[![CI](https://github.com/Nyuway-Cybersecurity/nyuwaymcpsandbox/actions/workflows/ci.yml/badge.svg)](https://github.com/Nyuway-Cybersecurity/nyuwaymcpsandbox/actions/workflows/ci.yml) [![PyPI](https://img.shields.io/pypi/v/nyuwaymcpsandbox)](https://pypi.org/project/nyuwaymcpsandbox/ [![Downloads](https://static.pepy.tech/badge/nyuwaymcpsandbox)](https://pepy.tech/project/nyuwaymcpsandbox) [![Python](https://img.shields.io/pypi/pyversions/nyuwaymcpsandbox)](https://pypi.org/project/nyuwaymcpsandbox/) [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE) [![Tests](https://img.shields.io/badge/tests-513%20passing-brightgreen)](#) [![Rules](https://img.shields.io/badge/detection%20rules-9-blue)](#detection-rules) [![Status](https://img.shields.io/badge/status-v1.0.0%20stable-brightgreen)](#)
 
 **Open-source behavioral sandbox for Model Context Protocol (MCP) servers.**
 
 Detonate any MCP server in a controlled, instrumented environment. Watch what it actually does at runtime — every network call, file access, environment variable read, subprocess spawn, tool invocation, and timing-based stealth signal. Verifiable behavioral evidence, not inferred intent.
+
+## 🎬 Demo
+
+The example below shows `nyuwaymcpsandbox` executing an MCP server inside an isolated sandbox and generating a behavioural security report.
+
+<p align="center">
+  <img src="docs/images/nyuwaymcpsandbox-demo.gif"
+       alt="Demo showing nyuwaymcpsandbox executing an MCP server inside an isolated sandbox and generating a behavioural security report.">
+</p>
 
 ```
 $ nyuwaymcpsandbox detonate pypi:mcp-server-git --mcp-command "python -m mcp_server_git --repository ."
